@@ -1,0 +1,134 @@
+{
+  "input_records": 3970,
+  "sources": {
+    "ECOM": 1346,
+    "POS": 1321,
+    "CRM": 1303
+  },
+  "true_entities": 2000,
+  "golden_records": 2043,
+  "review_queue_pairs": 788,
+  "thresholds": {
+    "t_low": 0.0326,
+    "t_best": 0.2951,
+    "t_high": 0.7391
+  },
+  "blocking": {
+    "n_records": 3970,
+    "total_pairs": 7878465,
+    "candidate_pairs": 42468,
+    "true_match_pairs": 2933,
+    "reduction_ratio": 0.9946,
+    "pair_completeness": 0.9908,
+    "pair_quality": 0.0684
+  },
+  "pairwise_classifier_t_best": {
+    "precision": 0.9656,
+    "recall": 0.9755,
+    "f1": 0.9705,
+    "tp": 2861,
+    "fp": 102,
+    "fn": 72
+  },
+  "pairwise_classifier_t_high": {
+    "precision": 0.9871,
+    "recall": 0.9427,
+    "f1": 0.9644,
+    "tp": 2765,
+    "fp": 36,
+    "fn": 168
+  },
+  "pairwise_clusters_t_best": {
+    "precision": 0.9024,
+    "recall": 0.9894,
+    "f1": 0.9439,
+    "tp": 2902,
+    "fp": 314,
+    "fn": 31
+  },
+  "pairwise_clusters_auto": {
+    "precision": 0.9753,
+    "recall": 0.9697,
+    "f1": 0.9725,
+    "tp": 2844,
+    "fp": 72,
+    "fn": 89
+  },
+  "pairwise_clusters_after_review": {
+    "precision": 0.9759,
+    "recall": 0.9945,
+    "f1": 0.9851,
+    "tp": 2917,
+    "fp": 72,
+    "fn": 16
+  },
+  "pairwise_fellegi_sunter_p50": {
+    "precision": 0.6449,
+    "recall": 0.9584,
+    "f1": 0.771,
+    "tp": 2811,
+    "fp": 1548,
+    "fn": 122
+  },
+  "cluster_t_best": {
+    "predicted_entities": 1967,
+    "true_entities": 2000,
+    "exact_cluster_match_rate": 0.9355,
+    "bcubed_precision": 0.9714,
+    "bcubed_recall": 0.9934,
+    "bcubed_f1": 0.9823,
+    "adjusted_rand_index": 0.9439,
+    "largest_predicted_cluster": 10
+  },
+  "cluster_auto": {
+    "predicted_entities": 2043,
+    "true_entities": 2000,
+    "exact_cluster_match_rate": 0.953,
+    "bcubed_precision": 0.9922,
+    "bcubed_recall": 0.9827,
+    "bcubed_f1": 0.9874,
+    "adjusted_rand_index": 0.9725,
+    "largest_predicted_cluster": 7
+  },
+  "cluster_after_review": {
+    "predicted_entities": 1995,
+    "true_entities": 2000,
+    "exact_cluster_match_rate": 0.977,
+    "bcubed_precision": 0.9922,
+    "bcubed_recall": 0.9967,
+    "bcubed_f1": 0.9944,
+    "adjusted_rand_index": 0.9851,
+    "largest_predicted_cluster": 7
+  },
+  "train": {
+    "records": 1660,
+    "pairs": 14610,
+    "matches": 1279,
+    "oof_pairwise_at_t_best": {
+      "precision": 0.976,
+      "recall": 0.9859,
+      "f1": 0.9809,
+      "tp": 1261,
+      "fp": 31,
+      "fn": 18
+    }
+  },
+  "lr_coefficients": {
+    "jw_first": 4.7005,
+    "jw_last": 1.069,
+    "jw_swapped": 1.1861,
+    "name_token_set": 0.8594,
+    "nickname_match": -0.2242,
+    "email_eq": 2.4481,
+    "email_missing": 1.2143,
+    "email_user_jw": 0.1628,
+    "phone_eq": 1.5177,
+    "phone_missing": 0.9538,
+    "addr_token_set": 1.7612,
+    "addr_missing": 1.4012,
+    "postcode_eq": 0.114,
+    "dob_eq": 1.8174,
+    "dob_missing": 1.2551
+  },
+  "runtime_seconds": 24.78
+}
